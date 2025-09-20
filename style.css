@@ -1,0 +1,138 @@
+  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+*{
+    font-size: Outfit;
+}
+body {
+  margin: 0;
+  font-family: Outfit;
+  background: linear-gradient(135deg, #141421, #1f1f2e);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  width: 420px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #e5ff00;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.set-time {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.set-time input {
+  width: 65px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: 0.2s;
+}
+
+.set-time input:focus {
+  outline: 2px solid #e5ff00;
+}
+
+.set-time button {
+  background: #e5ff00;
+  color: #000;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.set-time button:hover {
+  background: #f8ff70;
+}
+
+.current-title {
+  background: rgba(255, 255, 255, 0.08);
+  margin: 25px auto;
+  padding: 10px 20px;
+  border-radius: 25px;
+  width: fit-content;
+  font-weight: bold;
+  font-size: 15px;
+  color: #ddd;
+}
+
+.timers {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.timer {
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 18px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.timer:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+
+.timer.ended {
+  background: #e5ff00;
+  color: #000;
+  font-weight: bold;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 20px;
+}
+
+
+.timer button {
+  background: #000;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  color: #fff;
+}
+
+.timer button:hover {
+  background: #222;
+}
+#noTimers {
+  font-style: italic;
+  font-size: 14px;
+  color: #aaa;
+}
